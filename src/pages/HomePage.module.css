@@ -1,0 +1,13 @@
+.container {
+  min-height: 100vh;
+  padding: var(--space-xl) var(--space-md);
+  background-color: var(--color-bg);
+}
+
+.title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--color-text);
+  margin-bottom: var(--space-2xl);
+}
